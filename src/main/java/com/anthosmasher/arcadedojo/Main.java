@@ -109,7 +109,7 @@ public class Main extends JFrame {
             new Game("Guilty Gear Isuka", "ggisuka", "flycast"),
             new Game("Guilty Gear XX Slash", "ggxxsla", "flycast"),
             new Game("Guilty Gear XX Accent Core", "ggxxac", "flycast"),
-            new Game("Track & Field", "trckfld", "fbneo")
+            new Game("Track & Field", "trackfld", "fbneo")
     );
 
     private final Path root = Paths.get("").toAbsolutePath();
